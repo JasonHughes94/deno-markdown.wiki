@@ -2,7 +2,7 @@ deno-markdown is a simple markdown generator that's goal is to help make markdow
 
 # Setup
 
-- [Intall Deno](https://deno.land/#installation)
+- [Install Deno](https://deno.land/#installation)
 - Create a new Typescript file called `main.ts`
 - Add the following block of code to the top 
 ```typescript
